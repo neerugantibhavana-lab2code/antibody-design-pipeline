@@ -97,8 +97,8 @@ confirmed toolchain.
 
 ## Rough milestones
 
-- [✔️] Set up environment (ColabFold/AlphaFold-Multimer access, ProteinMPNN, PRODIGY, NetSolP)
-- [✔️ ] Get PDB 5GGS cleaned and antigen chain isolated
+✔️ Set up environment (ColabFold/AlphaFold-Multimer access, ProteinMPNN, PRODIGY, NetSolP)
+✔️ Get PDB 5GGS cleaned and antigen chain isolated
 - [ ] Run ProteinMPNN on the heavy-chain CDR loops → generate candidate sequences (Stage 1)
 - [ ] Fold candidates with ColabFold, obtain PAE
 - [ ] Run ipSAE + PRODIGY + CDR SASA on first candidate batch
